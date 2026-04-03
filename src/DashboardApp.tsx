@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import DemoOne from '@/components/ui/demo';
 import { 
   Globe, 
   Menu, 
@@ -292,6 +293,8 @@ export default function DashboardApp() {
                   </div>
                 </div>
               </div>
+            ) : activeModule === 'inquiries' ? (
+              <DemoOne />
             ) : (
               <div className="bg-white rounded-xl shadow-sm border border-slate-200 p-12 min-h-[400px] flex items-center justify-center border-dashed">
                 <div className="text-center">
