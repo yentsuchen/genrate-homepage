@@ -185,7 +185,7 @@ export default function DashboardApp() {
                           <circle cx="75" cy="45" r="3" fill="#FFFFFF" />
                           <line x1="75" y1="45" x2="75" y2="80" stroke="#FFFFFF" strokeWidth="3" />
                         </g>
-                        <text x="100" y="70" fontFamily="Arial, Helvetica, sans-serif" fontSize="56" fontWeight="900" fontStyle="italic" fill="#FFFFFF" letterSpacing="-1.5">SiliconMotion</text>
+                        <text x="100" y="70" fontFamily="Arial, Helvetica, sans-serif" fontSize="40" fontWeight="900" fontStyle="italic" fill="#FFFFFF" letterSpacing="-1.5">SiliconMotion</text>
                       </svg>
                     </div>
                     <h2 className="text-4xl md:text-5xl font-extrabold text-white tracking-tight drop-shadow-2xl max-w-4xl leading-tight" style={{ textShadow: '0 4px 20px rgba(0,0,0,0.5)' }}>
